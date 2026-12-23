@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Supply Chain Analytics Automation
 
 An end-to-end automated analytics workflow built using n8n to transform raw supply chain data into meaningful business insights and analytical reports.

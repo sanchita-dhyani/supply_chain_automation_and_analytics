@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Supply Chain Analytics Automation
 
 An end-to-end automated analytics workflow built using n8n to transform raw supply chain data into meaningful business insights and analytical reports.
@@ -59,3 +60,6 @@ Project Objective
 To demonstrate how automation and AI can streamline supply chain analytics, reduce repetitive manual work, and make business insights accessible through automatically generated reports.
 
 Project Category: Supply Chain Analytics | Business Intelligence | AI Automation
+=======
+# supply_chain_automation_and_analytics
+>>>>>>> 7ded893540c6ef3746e3c808fde90b3d409c1ba1
